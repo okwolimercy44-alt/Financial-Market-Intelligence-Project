@@ -1,0 +1,11 @@
+pandas
+requests
+sqlalchemy
+psycopg2-binary
+python-dotenv
+yfinance
+feedparser
+kafka-python==3.0.13
+pyspark==4.1.2
+streamlit
+plotly

@@ -1,0 +1,11 @@
+# Streamlit theme for the dashboard: white background with purple accents.
+[theme]
+base = "light"
+primaryColor = "#6D28D9"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F3FF"
+textColor = "#1E1B2E"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

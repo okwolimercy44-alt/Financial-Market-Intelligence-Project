@@ -1,0 +1,16 @@
+services:
+  financial-market-db:
+    image: postgres:17
+    container_name: financial-market-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5434:5432"
+    volumes:
+      - market_data_volume:/var/lib/postgresql/data
+
+volumes:
+  market_data_volume:
